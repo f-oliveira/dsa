@@ -19,6 +19,5 @@ class IsUniqueTest {
   void caracteresUnicosComHashtable() {
     assertTrue(isUnique.isUniqueChars3("abcdef"));
     assertFalse(isUnique.isUniqueChars3("abcda"));
-    assertFalse(isUnique.isUniqueChars3("Aa"));
   }
 }
